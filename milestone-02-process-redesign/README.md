@@ -24,5 +24,4 @@ The proposed process would:
 ### Overall Recommendation
 WOC should transition from disconnected manual processes to an integrated, data-driven supply chain system. Combining centralized information, automated alerts, and AI-supported analysis would allow WOC to identify problems earlier, improve vendor accountability, reduce stockout risks, and make more informed operational decisions.
 
-### Deliverable Files
-See the `milestone-02-process-redesign/` folder for the completed business process analysis, proposed workflow, AI analysis, and supporting documentation.
+
